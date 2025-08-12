@@ -1,0 +1,49 @@
+{
+	"name": "react-statevm",
+	"private": true,
+	"version": "0.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "vite",
+		"build": "vite build",
+		"lint": "eslint .",
+		"preview": "vite preview"
+	},
+	"dependencies": {
+		"@emotion/react": "^11.14.0",
+		"@emotion/styled": "^11.14.0",
+		"@hookform/resolvers": "^5.1.1",
+		"@mui/icons-material": "^7.1.2",
+		"@mui/material": "^7.1.2",
+		"@reduxjs/toolkit": "^2.8.2",
+		"@vitejs/plugin-basic-ssl": "^2.0.0",
+		"aos": "^2.3.4",
+		"axios": "^1.10.0",
+		"bootstrap": "^5.3.7",
+		"cleave.js": "^1.6.0",
+		"framer-motion": "^12.20.1",
+		"lottie-react": "^2.4.1",
+		"react": "^19.1.0",
+		"react-dom": "^19.1.0",
+		"react-google-recaptcha": "^3.1.0",
+		"react-hook-form": "^7.58.1",
+		"react-input-mask-next": "^3.0.0-alpha.12",
+		"react-redux": "^9.2.0",
+		"react-router-dom": "^7.6.2",
+		"react-toastify": "^11.0.5",
+		"zod": "^3.25.67"
+	},
+	"devDependencies": {
+		"@eslint/js": "^9.25.0",
+		"@types/react": "^19.1.2",
+		"@types/react-dom": "^19.1.2",
+		"@vitejs/plugin-react": "^4.4.1",
+		"connect-history-api-fallback": "^2.0.0",
+		"eslint": "^9.25.0",
+		"eslint-plugin-react-hooks": "^5.2.0",
+		"eslint-plugin-react-refresh": "^0.4.19",
+		"globals": "^16.0.0",
+		"prettier": "^3.6.2",
+		"vite": "^6.3.5"
+	}
+}

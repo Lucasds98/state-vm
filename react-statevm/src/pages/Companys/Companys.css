@@ -1,0 +1,13 @@
+.custom-dropdown .dropdown-item {
+	padding: 8px 16px;
+	width: 100%;
+	text-align: left;
+	border: none;
+	background: white;
+	cursor: pointer;
+	font-size: 14px;
+}
+
+.custom-dropdown .dropdown-item:hover {
+	background-color: #f1f1f1;
+}

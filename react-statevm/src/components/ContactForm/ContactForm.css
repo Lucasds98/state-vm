@@ -1,0 +1,33 @@
+.contact-form {
+	max-width: 600px;
+	width: 100%;
+	background: rgba(255, 255, 255, 0.05);
+	backdrop-filter: blur(10px);
+	border-radius: 16px;
+	padding: 2rem;
+	box-shadow: 0 0 20px rgba(0, 188, 212, 0.15);
+	transition: all 0.3s ease;
+}
+
+.contact-form:hover {
+	box-shadow: 0 0 25px rgba(0, 188, 212, 0.25);
+}
+
+.form-group input,
+.form-group textarea {
+	background-color: #111;
+	border: 1px solid rgba(255, 255, 255, 0.1);
+	transition: border 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+	border-color: #00bcd4;
+	outline: none;
+}
+
+.submit-button {
+	background: linear-gradient(45deg, #00bcd4, #008fa1);
+	box-shadow: 0 4px 10px rgba(0, 188, 212, 0.2);
+	font-size: 1rem;
+}

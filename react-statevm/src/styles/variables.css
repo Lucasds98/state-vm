@@ -1,0 +1,42 @@
+:root {
+  --primary-color: #222;
+  --secondary-color: #1e267b;
+  --third-color: #1C408C;
+  --fourth-color: #407220 ;
+
+  --primary-soft: #444;     
+  --secondary-soft: #3a4abc;
+  --third-soft: #4769b5;
+  --fourth-soft: #6ba243;
+
+  --text-color: #fff;
+}
+
+
+body.theme-first {
+  --sidebar-bg: var(--primary-color);
+  --topbar-bg: var(--primary-color);
+  --button-bg: var(--primary-color);
+  --button-soft: var(--primary-soft);
+}
+
+body.theme-second {
+  --sidebar-bg: var(--secondary-color);
+  --topbar-bg: var(--secondary-color);
+  --button-bg: var(--secondary-color);
+  --button-soft: var(--secondary-soft);
+}
+
+body.theme-third {
+  --sidebar-bg: var(--third-color);
+  --topbar-bg: var(--third-color);
+  --button-bg: var(--third-color);
+  --button-soft: var(--third-soft);
+}
+
+body.theme-fourth {
+  --sidebar-bg: var(--fourth-color);
+  --topbar-bg: var(--fourth-color);
+  --button-bg: var(--fourth-color);
+  --button-soft: var(--fourth-soft);
+}
